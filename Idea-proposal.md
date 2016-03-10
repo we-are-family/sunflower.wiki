@@ -1,7 +1,6 @@
-                                                  Idea Proposal 
+                                              **    Idea Proposal **
 
 **1.What is the name of the app you want to develop? **
-
        Sunflower向日葵
 
 **2.What is the app you want to develop? **
