@@ -9,9 +9,9 @@ Team members：LJC，LXW，ZZ，LXX，LJ
 
 **roles**
 
-scrum master： 
+scrum master： LJC
 
-product owner：
+product owner：LJC
 
 developer：everyone
 
