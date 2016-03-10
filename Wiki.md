@@ -5,7 +5,7 @@ sunflower向日葵
 
 **Team**
  
-Team members：LJC,LXW,ZZ，LXX，LJ
+Team members：LJC，LXW，ZZ，LXX，LJ
 
 **roles**
 
