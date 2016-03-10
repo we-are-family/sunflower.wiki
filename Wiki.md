@@ -1,4 +1,3 @@
-Welcome to the sunflower wiki!
 
 **App name**
 
