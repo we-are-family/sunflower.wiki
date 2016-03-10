@@ -20,4 +20,4 @@ developer：everyone
 
 **Idea Proposal**
 
-https://github.com/we-are-family/sunflower.wiki.git
+https://github.com/we-are-family/sunflower/wiki/Idea-proposal
