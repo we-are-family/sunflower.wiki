@@ -1,9 +1,10 @@
                                               **    Idea Proposal **
 
 **1.What is the name of the app you want to develop? **
-       Sunflower向日葵
+       
+   Sunflower向日葵
 
-**2.What is the app you want to develop? **
+**2.What is the app you want to develop?**
 
 （1）
 社会公益APP，收集各种社会公益活动给年轻人做，让有心想做公益的人有得参加有得贡献，很多时候想去做好事的人，不知道能做什么，不知道什么地方需要我们的帮助，与此同时却有不少地方和人需要大家的关爱，通过更多类似的社会公益APP，尽量改善这种情况 
