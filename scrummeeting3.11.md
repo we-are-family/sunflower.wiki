@@ -19,6 +19,8 @@ Idea proposal、 product backlog 、short description of the app的编写
 3 - What obstacles are impeding my progress?
 
 
+
+
 name: ZZ
 
 1 - What did I accomplished since the last Scrum?
