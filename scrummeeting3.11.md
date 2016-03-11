@@ -18,6 +18,10 @@ Idea proposal、 product backlog 、short description of the app的编写
 
 3 - What obstacles are impeding my progress?
 
+还未能熟悉使用github
+
+未成功安装安卓开发环境
+
 
 **name: ZZ**
 
