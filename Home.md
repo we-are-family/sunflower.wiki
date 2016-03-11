@@ -24,4 +24,4 @@ developer：everyone
 ## [**Short description of the app**](https://github.com/we-are-family/sunflower/wiki/Short-description-of-the-app)
 
 ## Scrum Meeting
-   date:3.11
+   date:[3.11](https://github.com/we-are-family/sunflower/wiki/scrummeeting3.11)
