@@ -22,7 +22,7 @@ developer：everyone
 https://github.com/we-are-family/sunflower/wiki/Short-description-of-the-app
 
 **Idea Proposal**
-
+[Short description of the app](https://github.com/we-are-family/sunflower/wiki/Short-description-of-the-app)
 https://github.com/we-are-family/sunflower/wiki/Idea-proposal
 
 **Product Backlog**
