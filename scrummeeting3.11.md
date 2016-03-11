@@ -1,4 +1,4 @@
-name:LXX
+**name:LXX**
 
 1 - What did I accomplished since the last Scrum?
 
@@ -19,9 +19,7 @@ Idea proposal、 product backlog 、short description of the app的编写
 3 - What obstacles are impeding my progress?
 
 
-
-
-name: ZZ
+**name: ZZ**
 
 1 - What did I accomplished since the last Scrum?
 
@@ -40,4 +38,23 @@ name: ZZ
 3 - What obstacles are impeding my progress?
 
 未成功配置开发环境。
+
+
+**name : LJ**
+
+1 – What did I accomplished since the last Scrum?
+
+完成idea proposal，product backlog探讨，
+
+了解使用github.
+
+2 - What will I do until the next Scrum?
+
+完善product backlog
+
+做任务，编写代码，完成初步demo
+
+3 - What obstacles are impeding my progress?
+
+Android SDK安装未成功
 
