@@ -62,3 +62,18 @@ Idea proposal、 product backlog 、short description of the app的编写
 
 Android SDK安装未成功
 
+**name : LXW**
+
+1 – What did I accomplished since the last Scrum?
+
+初步知道如何使用github;
+
+参与小组讨论，提出自己想法
+
+2 - What will I do until the next Scrum?
+
+完成sprint1和product backlog探讨
+
+3 - What obstacles are impeding my progress?
+
+安装Android SDK失败
