@@ -17,8 +17,8 @@ product owner：LJC
 
 developer：everyone
 
-[Short description of the app](https://github.com/we-are-family/sunflower/wiki/Short-description-of-the-app)
-
 [Idea Proposal](https://github.com/we-are-family/sunflower/wiki/Idea-proposal)
 
 [Product Backlog](https://github.com/we-are-family/sunflower/wiki/product-backlog)
+
+[Short description of the app](https://github.com/we-are-family/sunflower/wiki/Short-description-of-the-app)
