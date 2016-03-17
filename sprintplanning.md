@@ -1,35 +1,61 @@
-# Sprint goal
+## Sprint goal
 
-●#US1 – 实现志愿者和组织两个用户的注册
+●#US1 – 实现志愿者用户的注册、登录、退出
 
-●#US2 – 
+●#US2 – 实现志愿者用户的注册、登录、退出
             
-# Decompose each story into tasks
-● #US1
-○#T1 – Choose the images (30~40) we will use and upload them into the system
-○#T2 - Display the image into the screen
-○#T3 - Implement the slide function to change the pictures
-●#US2
-○#T4 - Assign a sound to an image
-○#T5 - Touch the image to play the sound
-○#T6 - Show a message with the name of the object of the image
+## Decompose each story into tasks
 
-Assign the tasks to dev
+● #US1
+
+○#T1 – 注册
+
+○#T2 - 登录
+
+○#T3 - 退出
+
+●#US2
+
+○#T4 - 注册
+
+○#T5 - 登录
+
+○#T6 - 退出
+
+## Assign the tasks to dev
+
 ●#T1
-○Developer: Lucas
-○Time: 4 Hours
+
+○Developer:
+
+○Time:  Hours
+
 ●#T2
-○Developer: William
-○Time: 6 Hours (Implementation)
+
+○Developer: 
+
+○Time:  Hours 
+
 ●#T3
-○Developer: William
-○Time: 9 Hours  (Research + Implementation)
+
+○Developer: 
+
+○Time:  Hours  
+
 ●#T4
-○Developer: Eva
-○Time: 8 Hours
+
+○Developer: 
+
+○Time:  Hours
+
 ●#T5
-○Developer: Eva
-○Time: 8 Hours
+
+○Developer: 
+
+○Time: Hours
+
 ●#T6
-○Developer: Lucas
-○Time: 10 Hours (Research + Implementation)
+
+○Developer: 
+
+○Time:  Hours 
