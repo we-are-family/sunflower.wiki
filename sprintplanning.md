@@ -6,63 +6,38 @@
 
 ●#US3 – 志愿者查看所有志愿爱心活动
            
-## Decompose each story into tasks
+## 任务分工
 
-● #US1
+### ● #US1
 
-○#T1 – 架构
+**○ #T1 – 架构**
 
-○#T2 -界面
+○ Developer:
 
-○#T3 - 建库（表）
+○ Time:  Hours
 
-○#T4 - 业务类
+**○ #T2 - 注册、登录界面**
 
-○#T5 - 整合运行
+○ Developer:
+
+○ Time:  Hours
+
+**○ #T3 - 建库（表）**
+
+○ Developer:
+
+○ Time:  Hours
+
+**○ #T4 - 业务类**
+
+○ Developer:
+
+○ Time:  Hours
+
+**○ #T5 - 整合运行**
+
+○ Developer:
+
+○ Time:  Hours
 
 
-●#US2
-
-○#T4 - 输入信息界面
-
-○#T5 - 连接数据库
-
-○#T6 - 将数据存入数据库
-
-## Assign the tasks to dev
-
-●#T1
-
-○Developer:
-
-○Time:  Hours
-
-●#T2
-
-○Developer: 
-
-○Time:  Hours 
-
-●#T3
-
-○Developer: 
-
-○Time:  Hours  
-
-●#T4
-
-○Developer: 
-
-○Time:  Hours
-
-●#T5
-
-○Developer: 
-
-○Time: Hours
-
-●#T6
-
-○Developer: 
-
-○Time:  Hours 
