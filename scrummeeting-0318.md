@@ -1,4 +1,4 @@
-name : LXW
+**name : LXW**
 
 1 – What did I accomplished since the last Scrum?
 
@@ -12,7 +12,7 @@ name : LXW
 
 功能分类不够完善。
 
-name: ZZ
+**name: ZZ**
 
 1 - What did I accomplished since the last Scrum?
 
@@ -59,3 +59,16 @@ name: ZZ
 
 对安卓开发很陌生
 
+**name : LJ**
+
+1 – What did I accomplished since the last Scrum?
+
+安装Android SDK；参与完善product backlog，sprintplanning
+
+2 - What will I do until the next Scrum?
+
+参与us1的代码编写
+
+3 - What obstacles are impeding my progress?
+
+需求分析有误，且不够具体化
