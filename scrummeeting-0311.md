@@ -77,3 +77,18 @@ Android SDK安装未成功
 3 - What obstacles are impeding my progress?
 
 安装Android SDK失败
+
+**name : LJC**
+
+1 – What did I accomplished since the last Scrum?
+
+参加小组讨论
+
+加入小组
+
+2 - What will I do until the next Scrum?
+
+完善wiki
+
+3 - What obstacles are impeding my progress?
+
