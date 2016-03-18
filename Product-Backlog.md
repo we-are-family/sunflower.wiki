@@ -7,7 +7,7 @@
 </tr>
 <tr>
 <td>Us1</td>
-<td>志愿者</td>
+<td colspan=4 align="center">志愿者</td>
 <td>注册登陆(邮箱，密码）</td>
 <td>3</td>
 </tr>
