@@ -1,9 +1,11 @@
 ## Sprint goal
 
-●#US1 – 实现志愿者用户的注册、登录、退出
+●#US1 – 志愿者注册、登录
 
-●#US2 – 实现用户的信息录入
-            
+●#US2 – 志愿者个人信息录入
+
+●#US3 – 志愿者申请参加爱心活动
+           
 ## Decompose each story into tasks
 
 ● #US1
