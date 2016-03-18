@@ -25,8 +25,9 @@ developer：everyone
 
 ## Scrum Meeting
 
-   date:[ 3.11 ](https://github.com/we-are-family/sunflower/wiki/scrummeeting3.11)
+   date:[ 3.11 ](https://github.com/we-are-family/sunflower/wiki/scrummeeting-0311)
   
-   date:[ 3.18 ]( 
+   date:[ 3.18 ](https://github.com/we-are-family/sunflower/wiki/scrummeeting-0318)
+
 
 ## [**Spintplanning**](https://github.com/we-are-family/sunflower/wiki/sprintplanning)
