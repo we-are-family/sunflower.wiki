@@ -84,11 +84,11 @@ Android SDK安装未成功
 
 参加小组讨论
 
-加入小组
-
 2 - What will I do until the next Scrum?
 
 完善wiki
 
 3 - What obstacles are impeding my progress?
+
+***
 
