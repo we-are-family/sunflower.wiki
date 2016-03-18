@@ -90,5 +90,5 @@ Android SDK安装未成功
 
 3 - What obstacles are impeding my progress?
 
-******
+
 
