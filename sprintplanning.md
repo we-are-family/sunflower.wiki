@@ -22,31 +22,25 @@
 
 ### ● #US1
 
-**○ #T1 – 架构**
+**○ #T1 – 注册、登录界面**
 
 ○ Developer:
 
 ○ Time:  Hours
 
-**○ #T2 - 注册、登录界面**
+**○ #T2 - 建库（表）**
 
 ○ Developer:
 
 ○ Time:  Hours
 
-**○ #T3 - 建库（表）**
+**○ #T3 - 业务类**
 
 ○ Developer:
 
 ○ Time:  Hours
 
-**○ #T4 - 业务类**
-
-○ Developer:
-
-○ Time:  Hours
-
-**○ #T5 - 整合运行**
+**○ #T4 - 整合运行**
 
 ○ Developer:
 
