@@ -4,4 +4,32 @@
 
 ●#US6 – 点击组织信息按钮，可进入组织信息界面；点击“编辑”按钮可上传组织简介（名称，电话，联系人，组织历史等），上传编辑完毕点击“完成”按钮，信息存入数据库
 
+## 任务分工
+
+### ● #US2   ● #US6  
+
+**○ #T1 – **
+
+○ Developer:
+
+○ Time: 48 Hours
+
+**○ #T2 - **
+
+○ Developer:
+
+○ Time:  48 Hours
+
+**○ #T3 - **
+
+○ Developer:
+
+○ Time:  48 Hours
+
+**○ #T4 - **
+
+○ Developer:
+
+○ Time:  48 Hours
+
 
