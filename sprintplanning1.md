@@ -36,30 +36,4 @@
 
 ○ Time:  48 Hours
 
-### ● #US2   ● #US6  
-
-**○ #T1 – **
-
-○ Developer:
-
-○ Time: 48 Hours
-
-**○ #T2 - **
-
-○ Developer:
-
-○ Time:  48 Hours
-
-**○ #T3 - **
-
-○ Developer:
-
-○ Time:  48 Hours
-
-**○ #T4 - **
-
-○ Developer:
-
-○ Time:  48 Hours
-
 
