@@ -35,7 +35,7 @@ developer：everyone
 
 ## Spintplanning
 
-   [**Spintplanning 1**](https://github.com/we-are-family/sunflower/wiki/sprintplanning)
+   [**Spintplanning 1**](https://github.com/we-are-family/sunflower/wiki/sprintplanning1)
 
    [**Spintplanning 2**](
 
