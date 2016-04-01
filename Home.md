@@ -33,6 +33,9 @@ developer：everyone
 
 
 
-## [**Spintplanning**](https://github.com/we-are-family/sunflower/wiki/sprintplanning)
+## Spintplanning
+
+   [**Spintplanning 1**](https://github.com/we-are-family/sunflower/wiki/sprintplanning)
+   
 
 ### [**Demo1**](http://pan.baidu.com/s/1nuRxhFj)
