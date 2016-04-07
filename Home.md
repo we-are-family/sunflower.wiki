@@ -13,7 +13,7 @@ Team members：LJC，LXW，ZZ，LXX，LJ
 
 scrum master： LJC
 
-product owner：LJC
+product owner：ZZ
 
 developer：everyone
 
