@@ -8,28 +8,24 @@
 
 ### ● #US2   ● #US6  
 
-**○ #T1 – **
+**○ #T1 – 界面实现**
 
-○ Developer:
+○ Developer:ZZ，LXX
 
-○ Time: 48 Hours
+○ Time:  Hours
 
-**○ #T2 - **
+**○ #T2 - 数据库连接**
 
-○ Developer:
+○ Developer:LJC
 
-○ Time:  48 Hours
+○ Time:   Hours
 
-**○ #T3 - **
+**○ #T3 - 整理代码，实现界面跳转和信息修改**
 
-○ Developer:
+○ Developer:LJ，LXW
 
-○ Time:  48 Hours
+○ Time:   Hours
 
-**○ #T4 - **
 
-○ Developer:
-
-○ Time:  48 Hours
 
 
