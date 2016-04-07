@@ -42,5 +42,8 @@ developer：everyone
    [**Spintplanning 2**](https://github.com/we-are-family/sunflower/wiki/sprintplanning2)
 
    
+## Demo
 
 ### [**Demo1**](http://pan.baidu.com/s/1nuRxhFj)
+
+## Architecture & Design
