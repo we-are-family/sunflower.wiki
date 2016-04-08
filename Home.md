@@ -17,7 +17,9 @@ product owner：ZZ
 
 developer：everyone
 
-## [Idea Proposal](https://github.com/we-are-family/sunflower/wiki/Idea-proposal)
+## Idea Proposal
+
+# ### ## [Idea Proposal](https://github.com/we-are-family/sunflower/wiki/Idea-proposal)
 
 ## [**Product Backlog**](https://github.com/we-are-family/sunflower/wiki/Product-Backlog)
 
