@@ -21,9 +21,13 @@ developer：everyone
 
    [Idea Proposal](https://github.com/we-are-family/sunflower/wiki/Idea-proposal)
 
-## [**Product Backlog**](https://github.com/we-are-family/sunflower/wiki/Product-Backlog)
+## Product Backlog
 
-## [**Short description of the app**](https://github.com/we-are-family/sunflower/wiki/Short-description-of-the-app)
+   [**Product Backlog**](https://github.com/we-are-family/sunflower/wiki/Product-Backlog)
+
+## Short description of the app
+
+   [**Short description of the app**](https://github.com/we-are-family/sunflower/wiki/Short-description-of-the-app)
 
 ## Scrum Meeting
 
