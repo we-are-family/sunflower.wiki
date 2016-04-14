@@ -52,4 +52,6 @@ developer：everyone
 
    [**Demo1**](http://pan.baidu.com/s/1nuRxhFj)
 
+   [**Demo2**](http://pan.baidu.com/s/1qXWHLRQ)
+
 ## Architecture & Design
