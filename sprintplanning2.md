@@ -12,7 +12,7 @@
 
 ○ Developer:ZZ，LXX
 
-○ Time:  Hours
+○ Time:  72Hours
 
 **○ #T2 - 数据库连接**
 
@@ -24,7 +24,7 @@
 
 ○ Developer:LJ，LXW
 
-○ Time:   Hours
+○ Time:   72Hours
 
 
 
