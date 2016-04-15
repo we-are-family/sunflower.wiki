@@ -25,3 +25,18 @@ sprint2做界面
 3 - What obstacles are impeding my progress?
 
 能力估计有误，需要减少任务量
+
+name: ZZ
+
+1 - What did I accomplished since the last Scrum?
+
+协助界面的完成。
+
+2 - What will I do until the next Scrum?
+
+继续做sprint2。
+
+3 - What obstacles are impeding my progress?
+
+导入Android代码失败。
+
