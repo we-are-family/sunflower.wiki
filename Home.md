@@ -47,6 +47,8 @@ developer：everyone
 
    [**Spintplanning 2**](https://github.com/we-are-family/sunflower/wiki/sprintplanning2)
 
+   Spintplanning 3
+
    
 ## Demo
 
