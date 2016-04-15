@@ -44,14 +44,14 @@ name: LXX
 
 1 - What did I accomplished since the last Scrum?
 
-    初步实现sprintplanning2，设计登陆、注册界面
+初步实现sprintplanning2，设计登陆、注册界面
 
 2 - What will I do until the next Scrum?
 
-    继续完善sprintplanning2，整合运行代码
+继续完善sprintplanning2，整合运行代码
 
 3 - What obstacles are impeding my progress?
 
-    高估了自己的能力，工作量定太大
+高估了自己的能力，工作量定太大
 
 
