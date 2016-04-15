@@ -17,6 +17,10 @@ product owner：ZZ
 
 developer：everyone
 
+## Short description of the app
+
+   [**Short description of the app**](https://github.com/we-are-family/sunflower/wiki/Short-description-of-the-app)
+
 ## Idea Proposal
 
    [**Idea Proposal**](https://github.com/we-are-family/sunflower/wiki/Idea-proposal)
@@ -25,9 +29,16 @@ developer：everyone
 
    [**Product Backlog**](https://github.com/we-are-family/sunflower/wiki/Product-Backlog)
 
-## Short description of the app
+## Architecture & Design
 
-   [**Short description of the app**](https://github.com/we-are-family/sunflower/wiki/Short-description-of-the-app)
+## Spintplanning
+
+   [**Spintplanning 1**](https://github.com/we-are-family/sunflower/wiki/sprintplanning1)
+
+   [**Spintplanning 2**](https://github.com/we-are-family/sunflower/wiki/sprintplanning2)
+
+   [**Spintplanning 3**](https://github.com/we-are-family/sunflower/wiki/sprintplanning3)
+
 
 ## Scrum Meeting
 
@@ -41,19 +52,9 @@ developer：everyone
 
 
 
-## Spintplanning
-
-   [**Spintplanning 1**](https://github.com/we-are-family/sunflower/wiki/sprintplanning1)
-
-   [**Spintplanning 2**](https://github.com/we-are-family/sunflower/wiki/sprintplanning2)
-
-   [**Spintplanning 3**](https://github.com/we-are-family/sunflower/wiki/sprintplanning3)
-
    
 ## Demo
 
    [**Demo1**](http://pan.baidu.com/s/1nuRxhFj)
 
    [**Demo2**](http://pan.baidu.com/s/1qXWHLRQ)
-
-## Architecture & Design
