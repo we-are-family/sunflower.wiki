@@ -1,12 +1,15 @@
-name : 
+name : pushlxx
 
 1 – What did I accomplished since the last Scrum?
 
+    协助完成sprintplanning2，设计个人信息界面
 
 
 2 - What will I do until the next Scrum?
 
+    完善sprintplanning2，实现sprintplanning3
 
 
 3 - What obstacles are impeding my progress?
 
+    对android stdio的使用不够熟悉，未能完成相关代码的编写
