@@ -30,3 +30,17 @@ name: ZZ
 不熟悉android studio的使用；
 
 对APP开发技术不了解。
+
+name: LXX
+
+1 - What did I accomplished since the last Scrum?
+
+协助完成sprintplanning1
+
+2 - What will I do until the next Scrum?
+
+初步设计sprintplanning2，学习代码上传到github
+
+3 - What obstacles are impeding my progress?
+
+对android stdio的使用很不熟悉
