@@ -13,3 +13,17 @@ name : pushlxx
 3 - What obstacles are impeding my progress?
 
 对android stdio的使用不够熟悉，未能完成相关代码的编写
+
+name : lxw
+
+1 – What did I accomplished since the last Scrum?
+
+协助参与界面编写
+
+2 - What will I do until the next Scrum?
+
+实现sprintplanning3
+
+3 - What obstacles are impeding my progress?
+
+数据库没有弄好
