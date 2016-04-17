@@ -50,6 +50,8 @@ developer：everyone
 
    date:[ 4.1  ](https://github.com/we-are-family/sunflower/wiki/scrummeeting-0401)
 
+   data:[ 4.8  ](https://github.com/we-are-family/sunflower/wiki/scrummeeting-0408)
+
    date:[ 4.15 ](https://github.com/we-are-family/sunflower/wiki/scrummeeting-0415)
 
 
