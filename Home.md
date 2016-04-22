@@ -31,6 +31,8 @@ developer：everyone
 
 ## Architecture & Design
 
+   [**Architecture & Design**](http://pan.baidu.com/s/1qYchMHY)
+
 ## Spintplanning
 
    [**Spintplanning 1**](https://github.com/we-are-family/sunflower/wiki/sprintplanning1)
