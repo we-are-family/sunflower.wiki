@@ -1,4 +1,4 @@
-name : pushlxx
+name : lxx
 
 1 – What did I accomplished since the last Scrum?
 
