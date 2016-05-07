@@ -12,7 +12,7 @@ name : lxx
 
 1 – What did I accomplished since the last Scrum?
 
-编写sprintplanninging3
+编写sprintplanning3
 
 2 - What will I do until the next Scrum?
 
