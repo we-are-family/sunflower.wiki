@@ -12,12 +12,12 @@ name : lxx
 
 1 – What did I accomplished since the last Scrum?
 
-    编写sprintplanninging3
+编写sprintplanninging3
 
 2 - What will I do until the next Scrum?
 
-    完成sprint goal3
+完成sprint goal3
 
 3 - What obstacles are impeding my progress?
 
-    编写代码很困难
+编写代码很困难
