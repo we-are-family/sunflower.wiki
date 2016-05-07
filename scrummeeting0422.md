@@ -7,3 +7,17 @@ name : lxw
 3 - What obstacles are impeding my progress?
 
    编程能力低
+
+name : lxx
+
+1 – What did I accomplished since the last Scrum?
+
+    编写sprintplanninging3
+
+2 - What will I do until the next Scrum?
+
+    完成sprint goal3
+
+3 - What obstacles are impeding my progress?
+
+    编写代码很困难
