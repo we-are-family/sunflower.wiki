@@ -21,3 +21,17 @@ name : lxx
 3 - What obstacles are impeding my progress?
 
 编写代码很困难
+
+name : zz
+
+1 – What did I accomplished since the last Scrum?
+
+完善sprintplanning2
+
+2 - What will I do until the next Scrum?
+
+完成sprintplanning3
+
+3 - What obstacles are impeding my progress?
+
+编写代码很困难
