@@ -27,3 +27,19 @@ name : lxw
 3 - What obstacles are impeding my progress?
 
 数据库没有弄好
+
+name : zz
+
+1 – What did I accomplished since the last Scrum?
+
+协助设计组织信息界面
+
+
+2 - What will I do until the next Scrum?
+
+完善sprintplanning2，实现sprintplanning3
+
+
+3 - What obstacles are impeding my progress?
+
+未能完成相关代码的编写
