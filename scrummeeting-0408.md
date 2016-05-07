@@ -25,3 +25,18 @@ name : lxx
 3 - What obstacles are impeding my progress?
 
 导入Android Studio代码不能运行
+
+name : zz
+
+1 – What did I accomplished since the last Scrum?
+
+协助录制demo2
+
+2 - What will I do until the next Scrum?
+
+参与设计组织信息界面
+
+3 - What obstacles are impeding my progress?
+
+未能很好地使用Android Studio编写代码
+
