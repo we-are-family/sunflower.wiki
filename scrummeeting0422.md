@@ -9,4 +9,5 @@ name : LJ
 设计了界面，未能实现数据库
 
 3 - What obstacles are impeding my progress?
+
 个人能力评估失误
