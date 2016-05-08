@@ -31,7 +31,9 @@ developer：everyone
 
 ## Architecture & Design
 
-   [**Architecture & Design**](http://pan.baidu.com/s/1qYchMHY)
+   [** Design**](http://pan.baidu.com/s/1qYchMHY)
+
+   [**Architecture**](http://pan.baidu.com/s/1pLrJKSj)
 
 ## Spintplanning
 
