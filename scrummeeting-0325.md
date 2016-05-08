@@ -44,3 +44,17 @@ name: LXX
 3 - What obstacles are impeding my progress?
 
 对android stdio的使用很不熟悉
+
+name: LJC
+
+1 - What did I accomplished since the last Scrum?
+
+实现界面初步设计
+
+2 - What will I do until the next Scrum?
+
+设计sprintplanning2，链接数据库
+
+3 - What obstacles are impeding my progress?
+
+链接数据库方面存在问题
