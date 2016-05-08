@@ -54,4 +54,16 @@ name: LXX
 
 高估了自己的能力，工作量定太大
 
+name : LJC
+
+1 – What did I accomplished since the last Scrum?
+
+进行界面制作
+
+2 - What will I do until the next Scrum?
+
+做sprint2
+
+3 - What obstacles are impeding my progress?
+
 
