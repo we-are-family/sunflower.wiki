@@ -43,3 +43,30 @@ name : zz
 3 - What obstacles are impeding my progress?
 
 未能完成相关代码的编写
+
+name : lJ
+
+1 – What did I accomplished since the last Scrum?
+
+完善sprintplanning3的目标规划
+
+2 - What will I do until the next Scrum?
+
+实现sprintplanning3
+
+3 - What obstacles are impeding my progress?
+
+代码架构不够好
+
+name : lJC
+
+1 – What did I accomplished since the last Scrum?
+
+继续实现数据库
+
+2 - What will I do until the next Scrum?
+
+完成sprintplanning3
+
+3 - What obstacles are impeding my progress?
+
