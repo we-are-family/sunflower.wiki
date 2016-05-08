@@ -72,3 +72,15 @@
 3 - What obstacles are impeding my progress?
 
 需求分析有误，且不够具体化
+
+**name : LJC**
+
+1 – What did I accomplished since the last Scrum?
+
+参与编写product backlog，sprintplanning
+
+2 - What will I do until the next Scrum?
+
+做界面
+
+3 - What obstacles are impeding my progress?
