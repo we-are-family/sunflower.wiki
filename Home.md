@@ -31,7 +31,7 @@ developer：everyone
 
 ## Architecture & Design
 
-   [** Design**](http://pan.baidu.com/s/1qYchMHY)
+   [**Design**](http://pan.baidu.com/s/1qYchMHY)
 
    [**Architecture**](http://pan.baidu.com/s/1pLrJKSj)
 
