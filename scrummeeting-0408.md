@@ -40,3 +40,30 @@ name : zz
 
 未能很好地使用Android Studio编写代码
 
+name : LJ
+
+1 – What did I accomplished since the last Scrum?
+
+协助制作demo2,完善代码
+
+2 - What will I do until the next Scrum?
+
+进行sprintgoal 2
+
+3 - What obstacles are impeding my progress?
+
+布局不成熟
+
+name : LJC
+
+1 – What did I accomplished since the last Scrum?
+
+协助制作demo2,完成sprintgoal 1的代码编写
+
+2 - What will I do until the next Scrum?
+
+进行sprintgoal 2
+
+3 - What obstacles are impeding my progress?
+
+数据库还在处理问题阶段
