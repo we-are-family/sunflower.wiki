@@ -69,3 +69,9 @@ developer：everyone
    [**Demo2**](http://pan.baidu.com/s/1qXWHLRQ)
 
    [**Demo3**](http://pan.baidu.com/s/1pLJ4vgR)
+
+
+
+## Manual Instruction Manual Opration Manual
+
+   [**manual instruction manual opration manual**](http://pan.baidu.com/s/1kVReoQV)
